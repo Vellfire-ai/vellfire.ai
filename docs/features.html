@@ -29,15 +29,15 @@
  <div class="cols">
   <div>
    <h3>Charts and panes</h3>
-   <ul><li>Add as many panes as you need under the price chart, and pick any indicator or formula for each one. Full pane picker <span class="soon-nov">Coming in November</span></li><li>Save layouts and switch between them in one click.</li><li>Oversold pane preset: a ready-made pane for spotting stretched moves, which you can adjust to your own settings.</li><li>Volume and relative strength against the market or a sector.</li></ul>
+   <ul><li>Add as many panes as you need under the price chart, and pick any indicator or formula for each one.</li><li>Save layouts and switch between them in one click.</li><li>Oversold pane preset: a ready-made pane for spotting stretched moves, which you can adjust to your own settings.</li><li>Volume and relative strength against the market or a sector.</li></ul>
    <h3>Plan on the chart</h3>
    <ul><li>Draw trend lines and horizontal levels.</li><li>Mark your plan on the chart (entry, stop and targets) before you trade.</li></ul>
   </div>
   <div>
    <h3>See the bigger picture</h3>
-   <ul><li>Top-down view: the same stock across several timeframes side by side.</li><li>Market view: the broad market and sectors at a glance.</li><li>Studies: a library of standard indicators with editable settings.</li><li>Grid layouts and pop-out windows for a second monitor.</li></ul>
+   <ul><li>Top-down view: the same stock across several timeframes side by side.</li><li>Heat map: the market and its sectors at a glance.</li><li>Studies: a library of standard indicators with editable settings.</li><li>Grid layouts and pop-out windows for a second monitor.</li></ul>
    <h3>Scans and watchlists</h3>
-   <ul><li>Live scans that update during the session.</li><li>Watchlists you can build, sort and link to the chart.</li></ul>
+   <ul><li>Live scans that update during the session, plus Morning Scans and an In Play view.</li><li>Watchlists you can build, sort and link to the chart.</li></ul>
    <h3>Command bar</h3>
    <ul><li>Type commands such as "add 20 EMA", "5 minute" or "ACME" in the command bar.</li></ul>
   </div>
@@ -49,7 +49,7 @@
  <p class="lead">Find stocks and check the numbers without leaving the desk.</p>
 
  <ul><li><b>Stock screener:</b> filter the market on price, volume, change, technical and fundamental fields. Save your screens and run them again any time.</li><li><b>Fundamentals:</b> earnings, financials, valuation and key figures on one page.</li><li><b>News:</b> headlines for your watchlist and the stock you're looking at.</li></ul>
- <p class="fine" style="margin-top:12px">The screener's data fields depend on your data connection. <span class="confirm" title="Needs the owner's sign-off before publishing">[CONFIRM]</span> which fundamentals and news sources Basic uses.</p>
+ <p class="fine" style="margin-top:12px">The screener's data fields depend on your data connection. Fundamentals and news come from the data keys you add yourself, such as Finnhub or Alpaca.</p>
  <div class="shots"><figure class="slot" data-shot="research-screener"><img src="img/basic_research-screener.png" alt="Screener with filter chips and results" onerror="this.hidden=true;this.nextElementSibling.hidden=false"><div class="placeholder needs-shot" data-shot="research-screener" hidden><svg class="fl"></svg><b>Screenshot 7</b><span>Screener with filter chips, built-in screens and a results table. Demo data.</span></div><figcaption>Screener with filter chips, built-in screens and a results table. <span class="fine">Demo data, fictional stocks.</span></figcaption></figure><figure class="slot" data-shot="research-fundamentals"><img src="img/basic_research-fundamentals.png" alt="Company page for a made-up demo stock" onerror="this.hidden=true;this.nextElementSibling.hidden=false"><div class="placeholder needs-shot" data-shot="research-fundamentals" hidden><svg class="fl"></svg><b>Screenshot 8</b><span>Company page for a made-up demo stock: chart, key figures and comparable stocks.</span></div><figcaption>Company page for a made-up demo stock: chart, key figures and comparable stocks. <span class="fine">Demo data, fictional stocks.</span></figcaption></figure></div>
 </div></section>
 <section class="fsec" id="trade"><div class="wrap">
@@ -58,18 +58,18 @@
 
  <div class="cols">
   <div>
-   <h3>Montage order pane <span class="soon-nov">Coming in November</span></h3>
-   <ul><li>Buy, sell and short.</li><li>Market, limit and stop order types. <span class="soon-nov">Coming in November</span> <span class="confirm" title="Needs the owner's sign-off before publishing">[CONFIRM]</span> full list</li><li>Size by shares, or by risk: enter your stop and your $ risk, and VellFire works out the share count.</li><li>Attach a stop and one or more targets to every entry.</li><li>Stop types include a set price, trailing, ATR-based, and move-to-break-even after the first target.</li><li>A preview shows your $ risk and whether the order fits your rules before you send it.</li></ul>
+   <h3>Montage order pane</h3>
+   <ul><li>Buy, short and flatten, with partial exits.</li><li>Market, limit and buy-stop entries.</li><li>Size by shares, or by risk: enter your stop and your $ risk, and VellFire works out the share count.</li><li>Attach a stop and one or more targets to every entry.</li><li>Stop types include a set price, trailing, ATR-based, and move-to-break-even after the first target.</li><li>A preview shows your $ risk and whether the order fits your rules before you send it.</li></ul>
   </div>
   <div>
    <h3>Level 2 ladder</h3>
    <ul><li>Market depth as a price ladder, from your broker's data. (Level 2 needs the matching subscription from your broker.)</li></ul>
    <h3>Hotkeys</h3>
    <ul><li>Keyboard shortcuts for entries, exits and cancels. Every hotkey order still carries a stop.</li></ul>
-   <p class="fine" style="margin-top:18px">In the beta, orders are paper trades: real prices, simulated fills. Live trading with your own IBKR account from launch.</p>
+   <p class="fine" style="margin-top:18px">Trade live with your own Interactive Brokers account, or practise on paper first. Live orders need your confirmation in the VellFire window, and every entry carries a stop.</p>
   </div>
  </div>
- <div class="shots"><figure class="slot" data-shot="trade-montage"><img src="img/basic_trade-montage.png" alt="Montage with risk-based sizing and attached stops" onerror="this.hidden=true;this.nextElementSibling.hidden=false"><div class="placeholder needs-shot" data-shot="trade-montage" hidden><svg class="fl"></svg><b>Screenshot 9</b><span>Trade page: Montage, positions, working orders and a chart with your entry, stop and plan lines, beside Level 2. Demo data.</span></div><figcaption>Trade page: Montage, positions, working orders and a chart with your entry, stop and plan lines, beside Level 2. Demo data. <span class="soon-nov">Coming in November</span> <span class="fine">Demo data, fictional stocks.</span></figcaption></figure><figure class="slot" data-shot="trade-ladder"><img src="img/basic_trade-ladder.png" alt="Level 2 ladder beside a 1-minute chart" onerror="this.hidden=true;this.nextElementSibling.hidden=false"><div class="placeholder needs-shot" data-shot="trade-ladder" hidden><svg class="fl"></svg><b>Screenshot 10</b><span>Level 2 ladder next to a 1-minute chart of a demo stock.</span></div><figcaption>Level 2 ladder next to a 1-minute chart of a demo stock. <span class="fine">Demo data, fictional stocks.</span></figcaption></figure></div>
+ <div class="shots"><figure class="slot" data-shot="trade-montage"><img src="img/basic_trade-montage.png" alt="Montage with risk-based sizing and attached stops" onerror="this.hidden=true;this.nextElementSibling.hidden=false"><div class="placeholder needs-shot" data-shot="trade-montage" hidden><svg class="fl"></svg><b>Screenshot 9</b><span>Trade page: Montage, positions, working orders and a chart with your entry, stop and plan lines, beside Level 2. Demo data.</span></div><figcaption>Trade page: Montage, positions, working orders and a chart with your entry, stop and plan lines, beside Level 2. Demo data. <span class="fine">Demo data, fictional stocks.</span></figcaption></figure><figure class="slot" data-shot="trade-ladder"><img src="img/basic_trade-ladder.png" alt="Level 2 ladder beside a 1-minute chart" onerror="this.hidden=true;this.nextElementSibling.hidden=false"><div class="placeholder needs-shot" data-shot="trade-ladder" hidden><svg class="fl"></svg><b>Screenshot 10</b><span>Level 2 ladder next to a 1-minute chart of a demo stock.</span></div><figcaption>Level 2 ladder next to a 1-minute chart of a demo stock. <span class="fine">Demo data, fictional stocks.</span></figcaption></figure></div>
 </div></section>
 <section class="fsec" id="risk"><div class="wrap">
  <h2>Risk</h2>
@@ -80,21 +80,20 @@
 </div></section>
 <section class="fsec" id="journal"><div class="wrap">
  <h2>Journal</h2>
- <p class="lead">Every trade recorded, reviewed and ready for tax time.</p>
+ <p class="lead">Every trade recorded and reviewed.</p>
 
- <ul><li><b>Trade log:</b> entry, exit, size, stop and result in $ and R, filled in automatically.</li><li><b>Notes and tags:</b> add your own notes and setup tags to each trade.</li><li><b>Stats:</b> win rate, average R, and results by setup, time of day and day of week.</li><li><b>Tax export:</b> <span class="soon-nov">Coming in November</span><ul><li>UK: capital gains with share matching (same-day, 30-day "bed and breakfast" rule, Section 104 pool) in GBP.</li><li>US: a Form 8949-style list of sales.</li><li>CSV export for your own spreadsheets.</li></ul></li></ul>
- <p class="fine" style="margin-top:12px">The tax export is a record of your trades to help you or your accountant. It is not tax advice. Check the figures before you file.</p>
- <div class="shots"><figure class="slot" data-shot="journal-log"><img src="img/basic_journal-log.png" alt="Journal trade log with tags" onerror="this.hidden=true;this.nextElementSibling.hidden=false"><div class="placeholder needs-shot" data-shot="journal-log" hidden><svg class="fl"></svg><b>Screenshot 12</b><span>Journal trade log with tags. Demo paper trades.</span></div><figcaption>Journal trade log with tags. <span class="fine">Demo data, fictional stocks.</span></figcaption></figure><figure class="slot" data-shot="journal-tax"><img src="img/basic_journal-tax.png" alt="UK tax export preview" onerror="this.hidden=true;this.nextElementSibling.hidden=false"><div class="placeholder needs-shot" data-shot="journal-tax" hidden><svg class="fl"></svg><b>Screenshot 13</b><span>UK tax export preview: demo disposals matched same-day, 30-day and Section 104, in GBP.</span></div><figcaption>UK tax export preview: demo disposals matched same-day, 30-day and Section 104, in GBP. <span class="soon-nov">Coming in November</span> <span class="fine">Demo data, fictional stocks.</span></figcaption></figure></div>
+ <ul><li><b>Trade log:</b> entry, exit, size, stop and result in $ and R, filled in automatically.</li><li><b>Notes and tags:</b> add your own notes and setup tags to each trade.</li><li><b>Stats:</b> win rate, average R, and results by setup, time of day and day of week.</li><li><b>Import:</b> bring in your broker's trade history so older trades sit beside the new ones.</li></ul>
+ <div class="shots"><figure class="slot" data-shot="journal-log"><img src="img/basic_journal-log.png" alt="Journal trade log with tags" onerror="this.hidden=true;this.nextElementSibling.hidden=false"><div class="placeholder needs-shot" data-shot="journal-log" hidden><svg class="fl"></svg><b>Screenshot 12</b><span>Journal trade log with tags. Demo paper trades.</span></div><figcaption>Journal trade log with tags. <span class="fine">Demo data, fictional stocks.</span></figcaption></figure></div>
 </div></section>
 <section class="fsec" id="setup"><div class="wrap">
  <h2>Setup</h2>
  <p class="lead">Connect, choose a theme, get help.</p>
 
- <ul><li>Connect your own Interactive Brokers or Alpaca account, or use demo data. We set the connections up with you.</li><li>Theme (light or dark), layouts and hotkeys.</li><li>Get help: builds a support file, shows you what's in it, and opens an email to us.</li><li>Updates install themselves outside US market hours, and your settings and journal are kept.</li></ul>
+ <ul><li>Connect your own Interactive Brokers or Alpaca account, or use demo data. We set the connections up with you.</li><li>Theme (light or dark), layouts and hotkeys.</li><li>Get help: builds a support file, shows you what's in it, and opens an email to us.</li><li>Updates are your choice: nothing is pushed to your PC. When you want the latest version, you update it yourself, and your settings and journal are kept.</li></ul>
 </div></section>
 
 <section id="not-in-basic" style="scroll-margin-top:120px"><div class="wrap">
- <aside class="soon" style="max-width:640px"><h3>What the starting desk doesn't include</h3><p class="muted">The starting desk is for stocks. It doesn't include options data or a backtester. For more details on what can be added, get in touch.</p></aside>
+ <aside class="soon" style="max-width:640px"><h3>What the starting desk doesn't include</h3><p class="muted">The starting desk is for stocks. It doesn't include options data. For more details on what can be added, get in touch.</p></aside>
 </div></section>
 <section class="cta-band">
  <div class="wrap">
@@ -107,7 +106,7 @@
 <footer><div class="wrap">
  <div class="cols">
   <div><p class="brandline">VellFire<span style="color:var(--accent)">.Ai</span></p><p>Bespoke trading software for Windows. Your broker, your data, your rules.</p></div>
-  <div><h4>Product</h4><a href="index.html#how">How it works</a><a href="features.html">Features</a><a href="get-started.html">How setup works</a></div>
+  <div><h4>Product</h4><a href="index.html#how">How it works</a><a href="features.html">Features</a><a href="why.html">Why VellFire</a><a href="get-started.html">How setup works</a></div>
   <div><h4>Help</h4><a href="help.html">Help &amp; FAQ</a><a href="get-started.html#ibkr">Connect Interactive Brokers</a><a href="get-started.html#alpaca">Connect Alpaca</a><p>Contact: <a data-mail href="mailto:hello@vellfire.ai">hello@vellfire.ai</a></p><p>Support: Monday to Friday, 9am to 5pm New York time.</p></div>
   <div><h4>Legal</h4><a href="security.html">Security</a><a href="privacy.html">Privacy</a><a href="terms.html">Terms</a><a href="risk.html">Risk warning</a><a href="notices.html">Open-source notices</a></div>
  </div>
