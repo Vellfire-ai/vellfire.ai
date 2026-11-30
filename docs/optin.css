@@ -1,0 +1,11 @@
+.optin-sec{padding:40px 0;background:var(--bg);border-top:1px solid var(--line)}
+.optin{max-width:460px;margin:0 auto;padding:22px;background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);text-align:left}
+.optin h2{margin:0 0 6px;font-size:22px}
+.optin .of{display:block;font-size:14px;color:var(--muted);margin-top:12px}
+.optin .of input{display:block;width:100%;box-sizing:border-box;margin-top:4px;padding:10px;font:inherit;color:var(--text);background:var(--bg);border:1px solid var(--line);border-radius:7px}
+.optin .oc{display:flex;gap:10px;align-items:flex-start;font-size:14px;margin-top:14px}
+.optin .oc input{margin-top:3px;width:18px;height:18px;flex:none}
+.optin .of-hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
+.optin button{margin-top:14px}
+.optin .of-msg{margin:10px 0 0;font-size:14px;min-height:20px}
+.optin .of-msg.bad{color:var(--red)}
