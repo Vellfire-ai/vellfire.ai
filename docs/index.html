@@ -109,6 +109,23 @@
   <div class="sub muted" style="margin-top:12px;font-size:14px">For more details, get in touch by email: <a data-mail="More details" href="mailto:hello@vellfire.ai?subject=More%20details">hello@vellfire.ai</a></div>
  </div>
 </section>
+<link rel="stylesheet" href="optin.css">
+<section class="optin-sec"><div class="wrap">
+<!-- optin:start -->
+<form class="optin" id="optin" data-source="home" novalidate>
+ <h2>Get VellFire updates</h2>
+ <p class="muted">Get VellFire updates and our free 'risk-first trading desk' checklist.</p>
+ <label class="of">Name (optional)<input type="text" name="name" autocomplete="given-name" maxlength="80"></label>
+ <label class="of">Email<input type="email" name="email" autocomplete="email" required maxlength="254"></label>
+ <div class="of-hp" aria-hidden="true"><label>Leave this empty<input type="text" name="website" tabindex="-1" autocomplete="off"></label></div>
+ <label class="oc"><input type="checkbox" name="consent" value="yes"> <span>Email me VellFire news and offers. Unsubscribe any time.</span></label>
+ <p class="muted" style="font-size:13px;margin:6px 0 0">How we use your details: see our <a href="privacy.html#mailing-list">privacy notice</a>.</p>
+ <button class="btn fire" type="submit">Send me the checklist</button>
+ <p class="of-msg" role="status" aria-live="polite"></p>
+</form>
+<!-- optin:end -->
+</div></section>
+<script src="optin.js"></script>
 <footer><div class="wrap">
  <div class="cols">
   <div><p class="brandline">VellFire<span style="color:var(--accent)">.Ai</span></p><p>Bespoke trading software for Windows. Your broker, your data, your rules.</p></div>
